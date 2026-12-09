@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37627.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lanchonete", "Lanchonete\Lanchonete.csproj", "{8CD36FDE-5BBB-42F0-86FE-81506BCFAD2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CD36FDE-5BBB-42F0-86FE-81506BCFAD2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CD36FDE-5BBB-42F0-86FE-81506BCFAD2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CD36FDE-5BBB-42F0-86FE-81506BCFAD2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CD36FDE-5BBB-42F0-86FE-81506BCFAD2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE6FCBCF-9CBE-44A8-910F-8886F67079B6}
+	EndGlobalSection
+EndGlobal
